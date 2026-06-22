@@ -7,4 +7,14 @@
 Tools → Volume Data → Fit in map
 ```
 
+> **02 自动选中复合物的相互作用位点**
+```text
+Molecule Display 导航栏 → 点 Interfaces → 在右下角无向图中左键某条线 → 选择 Select contact residues of xx and xx
+```
+
+> **03 手动设置选中片段的颜色**
+```text
+选中结构后，导航栏依次点：Actions → Color
+```
+
 ##### [ChimeraX 官方文档](https://www.cgl.ucsf.edu/chimerax/docs/user/index.html)

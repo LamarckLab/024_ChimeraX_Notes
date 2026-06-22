@@ -59,22 +59,12 @@ mm #3 to #1
 按住 Ctrl + Shift，左键
 ```
 
-> **11 自动选中复合物的相互作用位点**
-```text
-Molecule Display 导航栏 → 点 Interfaces → 在右下角无向图中左键某条线 → 选择 Select contact residues of xx and xx
-```
-
-> **12 把结构导出为 png 并设置透明背景**
+> **11 把结构导出为 png 并设置透明背景**
 ```bash
 save output.png transparentBackground true
 ```
 
-> **13 手动设置选中片段的颜色**
-```text
-选中结构后，导航栏依次点：Actions → Color
-```
-
-> **14 处理 T=3 衣壳的 ASU —— 给链重命名并从 1 开始重新编号**
+> **12 处理 T=3 衣壳的 ASU —— 给链重命名并从 1 开始重新编号**
 
 当前 pdb 有三条链，但是编号是：`/A 1-245, /B 246-440, /B 442-637`，需要改造成：`/A 1-245, /B 1-195, /C 1-196`
 ```bash
@@ -103,7 +93,7 @@ renumber #1 start 1 relative false
 save ABC.pdb model #1
 ```
 
-> **15 调整选中部分的透明度**
+> **13 调整选中部分的透明度**
 ```bash
 transparency sel 60 target ac
 ```
