@@ -98,4 +98,13 @@ save ABC.pdb model #1
 transparency sel 60 target ac
 ```
 
+> **14 叠合时手动指定链的对应关系**
+
+默认的 `pairing bb` 只会自动挑打分最高的一对链来算叠合，多链复合物需要用 `pairing ss` 显式指定链对
+```bash
+mm #2/B,C to #1/A,B pairing ss    # #2/B 对 #1/A，#2/C 对 #1/B，两对链一起拟合
+mm #2/B,C to #1/A,B pair ss bring #3    # 让 #3 跟着 #2 一起移动
+```
+两边链的数量必须相等，按书写顺序一一对应；叠合后整个 `#2` 模型刚体移动，指定的链只决定哪些残基参与拟合
+
 ##### [ChimeraX 官方文档](https://www.cgl.ucsf.edu/chimerax/docs/user/index.html)
