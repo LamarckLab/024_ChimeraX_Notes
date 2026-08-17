@@ -107,4 +107,12 @@ mm #2/B,C to #1/A,B pair ss bring #3    # 让 #3 跟着 #2 一起移动
 ```
 两边链的数量必须相等，按书写顺序一一对应；叠合后整个 `#2` 模型刚体移动，指定的链只决定哪些残基参与拟合
 
+> **15 同时打开几十个结构时，自动轮播**
+
+`perframe` 让它自动轮播，`$1` 被 `range` 里的数字依次替换
+```bash
+perframe "hide models; show #$1 models" range 1,24 interval 30    # 共 24 个模型，每 30 帧换一个
+perframe stop                                                     # 停止轮播
+```
+
 ##### [ChimeraX 官方文档](https://www.cgl.ucsf.edu/chimerax/docs/user/index.html)
