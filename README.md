@@ -16,7 +16,7 @@
 | 文档                       | 说明                              |
 | :------------------------- | :-------------------------------- |
 | [ChimeraX_Commands.md](./ChimeraX_Commands.md) | ChimeraX 命令行常用指令           |
-| [ChimeraX_Options.md](./ChimeraX_Options.md)   | ChimeraX 图形界面常用菜单操作路径 |
+| [ChimeraX_Options.md](./ChimeraX_Options.md)   | ChimeraX 图形界面常用操作（菜单路径 / 鼠标键盘） |
 
 ---
 
