@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="./docs_EN/README_EN.md">English</a> | <strong>中文</strong>
+</p>
+
 <h1 align="center">🧬 ChimeraX 常用命令与功能笔记</h1>
 
 <p align="center"><em>—— 2025.08.26</em></p>

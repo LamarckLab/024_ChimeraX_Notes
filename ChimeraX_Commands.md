@@ -1,3 +1,10 @@
+<p align="left">
+  <a href="./README.md">首页</a>
+</p>
+<p align="right">
+  <a href="./docs_EN/ChimeraX_Commands_EN.md">English</a> | <strong>中文</strong>
+</p>
+
 ## Lamarck &nbsp; &nbsp; &nbsp; 2025-08-26
 #### 该文档用于记录 ChimeraX 命令行的常用指令
 ---
