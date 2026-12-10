@@ -61,6 +61,15 @@ delete #1/C:72,75,78      # delete discrete residues
 transparency sel 60 target ac    # a = atom, c = cartoon; both are changed
 ```
 
+> **10 Show the crystallographic waters**
+
+`solvent` is a built-in ChimeraX keyword, equivalent to `:HOH`
+```bash
+show solvent atoms             # show every water
+hide solvent atoms             # hide the waters
+delete solvent                 # remove the waters altogether
+```
+
 ## Advanced commands
 
 > **01 Find neighboring residues**
@@ -88,6 +97,16 @@ The two sides must name the same number of chains, matched in the order written.
 ```bash
 perframe "hide models; show #$1 models" range 1,24 interval 120   # 24 models, switching every 120 frames
 perframe stop                                                     # stop cycling
+```
+
+> **04 Show only the waters around a region of interest**
+
+`:<` selects residues by distance; with many waters, hide them all first and reveal only what is needed
+```bash
+hide solvent atoms
+show (solvent & ligand :<4) atoms             # waters within 4 Å of the ligand
+show (solvent & /A :<4 & /B :<4) atoms        # waters bridging the A/B chain interface
+hbonds ligand restrict solvent reveal true    # ligand-water H-bonds; reveal displays the waters involved
 ```
 
 ##### [ChimeraX official documentation](https://www.cgl.ucsf.edu/chimerax/docs/user/index.html)

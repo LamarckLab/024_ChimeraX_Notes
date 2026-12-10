@@ -61,6 +61,15 @@ delete #1/C:72,75,78      # 删除离散残基
 transparency sel 60 target ac    # a = atom、c = cartoon，表示两种的透明度都修改
 ```
 
+> **10 显示结构里的结晶水**
+
+`solvent` 是 ChimeraX 的内置关键词，等价于 `:HOH`
+```bash
+show solvent atoms             # 显示全部结晶水
+hide solvent atoms             # 隐藏结晶水
+delete solvent                 # 直接删掉结晶水
+```
+
 ## 进阶命令
 
 > **01 寻找邻近的残基**
@@ -88,6 +97,16 @@ mm #2/B,C to #1/A,B pair ss bring #3    # 让 #3 跟着 #2 一起移动
 ```bash
 perframe "hide models; show #$1 models" range 1,24 interval 120   # 共 24 个模型，每 120 帧换一个
 perframe stop                                                     # 停止轮播
+```
+
+> **04 只看感兴趣区域的结晶水**
+
+`:<` 按距离圈选残基，水太多时先整体隐藏再按需显示
+```bash
+hide solvent atoms
+show (solvent & ligand :<4) atoms             # 配体 4 Å 以内的水
+show (solvent & /A :<4 & /B :<4) atoms        # A/B 链界面上的桥接水
+hbonds ligand restrict solvent reveal true    # 配体与水的氢键，reveal 自动显示涉及的水
 ```
 
 ##### [ChimeraX 官方文档](https://www.cgl.ucsf.edu/chimerax/docs/user/index.html)
