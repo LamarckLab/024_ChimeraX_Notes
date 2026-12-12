@@ -70,6 +70,14 @@ hide solvent atoms             # 隐藏结晶水
 delete solvent                 # 直接删掉结晶水
 ```
 
+> **11 选中结构里的离子**
+
+```bash
+select :CL                    # 按残基名选，只要游离的氯离子
+select :ZN                    # 锌离子
+select :NA,K,MG               # 一次选多种，逗号隔开
+```
+
 ## 进阶命令
 
 > **01 寻找邻近的残基**

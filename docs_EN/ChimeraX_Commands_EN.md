@@ -70,6 +70,14 @@ hide solvent atoms             # hide the waters
 delete solvent                 # remove the waters altogether
 ```
 
+> **11 Select the ions in a structure**
+
+```bash
+select :CL                    # by residue name, free chloride ions only
+select :ZN                    # zinc ions
+select :NA,K,MG               # several at once, comma-separated
+```
+
 ## Advanced commands
 
 > **01 Find neighboring residues**
