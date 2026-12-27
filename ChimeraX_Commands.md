@@ -56,9 +56,12 @@ delete #1/C:72-78         # 删除连续残基
 delete #1/C:72,75,78      # 删除离散残基
 ```
 
-> **09 调整选中部分的透明度**
+> **09 调整透明度**
+
+`target` 指定透明度作用在什么上；百分比 0 = 不透明，100 = 完全看不见
 ```bash
-transparency sel 60 target ac    # a = atom、c = cartoon，表示两种的透明度都修改
+transparency sel 60 target ac       # a = atom、c = cartoon，表示两种的透明度都修改
+transparency solvent 80 target a    # 调整水分子的透明度
 ```
 
 > **10 显示结构里的结晶水**

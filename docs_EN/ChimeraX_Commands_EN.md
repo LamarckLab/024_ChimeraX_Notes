@@ -56,9 +56,12 @@ delete #1/C:72-78         # delete a contiguous range
 delete #1/C:72,75,78      # delete discrete residues
 ```
 
-> **09 Adjust the transparency of the selection**
+> **09 Adjust transparency**
+
+`target` sets what the transparency applies to; the percentage runs from 0 = opaque to 100 = invisible
 ```bash
-transparency sel 60 target ac    # a = atom, c = cartoon; both are changed
+transparency sel 60 target ac       # a = atom, c = cartoon; both are changed
+transparency solvent 80 target a    # adjust the transparency of the waters
 ```
 
 > **10 Show the crystallographic waters**
